@@ -84,14 +84,14 @@
 * 通用方法，元素的宽高未知
 ## 方式一：CSS3 transform
 
-　　　　　 .parent {
-    　　　　 position: relative;
-　　　　　 }
-　　　　　 .child {
-    　　　　 position: absolute;
-    　　　 　top: 50%;
-    　　　　transform: translateY(-50%);
-　　　　　 }
+　　　　　.parent {
+    　　　　position: relative;
+　　　　　}
+　　　　　.child {
+    　　　　position: absolute;
+    　　　 top: 50%;
+    　　　 transform: translateY(-50%);
+　　　　　}
 
 ## 方式二：Flex 布局
         .parent {
