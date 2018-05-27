@@ -18,31 +18,31 @@
 
 * 居中的元素为常规文档流中的内联元素(display: inline)
   常见的内联元素有：span, a, img, input, label 等等
-    .parent {
-      text-align: center;
-    }
+     .parent {
+       text-align: center;
+     }
 
     此方法同样适用于 display: inline-block 的元素。
 
 * 居中的元素为常规文档流中的块元素(display: block)
   常见的块元素：div, h1~h6, table, p, ul, li 等等
 
-方式一：设置 margin
-     .parent {
-       width: 100%;
-     }
-     .child {
-       width: 600px;
-       height: 50px;
-       margin: 0 auto;
-       background: #999;
-    }
+## 方式一：设置 margin
+      .parent {
+        width: 100%;
+      }
+      .child {
+        width: 600px;
+        height: 50px;
+        margin: 0 auto;
+        background: #999;
+      }
 此方法只能进行水平的居中，且对浮动元素或绝对定位元素无效。
 
- 方式二：修改为 inline-block 属性
-     .parent {
-       text-align: center;
-     }
-     .child {
-       display: inline-block;
-     }
+##  方式二：修改为 inline-block 属性
+      .parent {
+        text-align: center;
+      }
+      .child {
+        display: inline-block;
+      }
