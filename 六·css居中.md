@@ -82,7 +82,7 @@
 
 # 垂直居中元素：
 * 通用方法，元素的宽高未知
-##　方式一：CSS3 transform
+## 方式一：CSS3 transform
 
 　　　　　 .parent {
     　　　　 position: relative;
