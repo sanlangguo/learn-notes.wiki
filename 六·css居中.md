@@ -46,3 +46,57 @@
       .child {
         display: inline-block;
       }
+
+* 居中的元素为浮动元素
+
+     .child {
+       width: 100px;
+       float: left;
+       position: relative;
+       left: 50%;
+       margin-left: -50px;
+     }
+
+* 居中的元素为绝对定位元素
+## 方式一：
+     .parent {
+       position: relative;
+     }
+     .child {
+       position: absolute;
+       width: 100px;
+      left: 50%;
+       margin-left: -50px;
+    }
+## 方式二：
+      .parent {
+        position: relative;
+      } 
+      .child {
+        position: absolute;
+        width: 100px;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+       }
+
+# 垂直居中元素：
+* 通用方法，元素的宽高未知
+##　方式一：CSS3 transform
+　　　　　.parent {
+    　　　　position: relative;
+　　　　　}
+　　　　　.child {
+    　　　　position: absolute;
+    　　　　top: 50%;
+    　　　　transform: translateY(-50%);
+　　　　　}
+
+## 方式二：Flex 布局
+     .parent {
+       display: flex;
+       align-items: center;
+     }
+
+
+## 参考 https://zhuanlan.zhihu.com/p/25068655?refer=learncoding
