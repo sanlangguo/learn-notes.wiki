@@ -93,10 +93,10 @@
 　　　　　}
 
 ## 方式二：Flex 布局
-     .parent {
-       display: flex;
-       align-items: center;
-     }
+        .parent {
+          display: flex;
+          align-items: center;
+        }
 
 
 ## 参考 https://zhuanlan.zhihu.com/p/25068655?refer=learncoding
