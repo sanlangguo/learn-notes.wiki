@@ -59,15 +59,15 @@
 
 * 居中的元素为绝对定位元素
 ## 方式一：
-     .parent {
-       position: relative;
-     }
-     .child {
-       position: absolute;
-       width: 100px;
-      left: 50%;
-       margin-left: -50px;
-    }
+      .parent {
+        position: relative;
+      }
+      .child {
+        position: absolute;
+        width: 100px;
+        left: 50%;
+        margin-left: -50px;
+      }
 ## 方式二：
       .parent {
         position: relative;
@@ -83,14 +83,15 @@
 # 垂直居中元素：
 * 通用方法，元素的宽高未知
 ##　方式一：CSS3 transform
-　　　　　.parent {
-    　　　　position: relative;
-　　　　　}
-　　　　　.child {
-    　　　　position: absolute;
-    　　　　top: 50%;
+
+　　　　　 .parent {
+    　　　　 position: relative;
+　　　　　 }
+　　　　　 .child {
+    　　　　 position: absolute;
+    　　　 　top: 50%;
     　　　　transform: translateY(-50%);
-　　　　　}
+　　　　　 }
 
 ## 方式二：Flex 布局
         .parent {
