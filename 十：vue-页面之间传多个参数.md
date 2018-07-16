@@ -2,8 +2,8 @@
 A页面配置要传的参数和路径
 
      this.$router.push({
-	 name: 'createPlate',
-	 params: {
+	  name: 'createPlate',
+	  params: {
 	   id: this.selectedTic[selectedTicLength - 1],
 	   length: selectedTicLength
 	  }
