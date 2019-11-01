@@ -1,3 +1,4 @@
+# 方式一
     <!doctype html>
     <html>
       <head>
@@ -34,3 +35,22 @@
         <div class="foot">这是底部</div>
      </body>
     </html>
+# 方式二
+
+    <style>
+      .Site {
+         display: flex;
+         min-height: 100vh;
+         flex-direction: column;
+       }
+      .Site-content {
+       flex: 1;
+      }
+    </style>
+    <body class="Site">
+      <header>…</header>
+      <main class="Site-content">…</main>
+      <footer>…</footer>
+    </body>
+    
+  
