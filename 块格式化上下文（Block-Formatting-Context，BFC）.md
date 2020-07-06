@@ -19,3 +19,11 @@
 
 块格式化上下文对浮动定位（[参见 float](https://developer.mozilla.org/zh-CN/docs/CSS/float)）与清除浮动（[参见 clear](https://developer.mozilla.org/zh-CN/docs/Web/CSS/clear)）都很重要。浮动定位和清除浮动时只会应用于同一个BFC内的元素。浮动不会影响其它BFC中元素的布局，而清除浮动只能清除同一BFC中在它前面的元素的浮动。外边距折叠（Margin collapsing）也只会发生在属于同一BFC的块级元素之间。
 
+##### BFC 应用场景
+
+1. 同一个 BFC 下外边距会发生折叠
+2. BFC 可以包含浮动的元素（清除浮动）
+3. BFC 可以阻止元素被浮动元素覆盖
+
+[code 链接](https://codepen.io/sanlangguo/pen/OJMQGQO)
+
