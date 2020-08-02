@@ -54,14 +54,6 @@ service.interceptors.response.use(
     return response;
   },
   (error) => {
-    if (error.response && (error.response.status === 401 || error.response.status === 403)) {
-      message.error(error.response.status);
-      window.localStorage.clear();
-      window.location.replace("/johnson-system/login");
-    }
-    if (error === "Request failed with status code 500") {
-      return false;
-    }
     return Promise.reject(error);
   }
 );
