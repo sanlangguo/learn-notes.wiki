@@ -1,0 +1,3 @@
+* mysql
+* sequlize
+* pm2
